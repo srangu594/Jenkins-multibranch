@@ -1,4 +1,4 @@
-node('built-in') 
+node('build-in') 
 {
     stage('Continuous Download_master') 
 	{
